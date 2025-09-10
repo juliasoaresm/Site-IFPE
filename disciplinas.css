@@ -1,0 +1,256 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+header {
+    display: grid;
+    background-color: #00420C;
+    height: 123px;
+    color: white;
+    width: 100%;
+    font-size: 1rem;
+    justify-content: space-between;
+    grid-template-columns: 1fr 1fr;
+}
+
+.headercontainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+}
+
+#titulo2 {
+    display: none;
+}
+
+.logo-titulo {
+    display: flex;
+    font-size: 20px;
+    gap: 20px;
+    padding-bottom: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#logo {
+    width: 40px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.menuimg {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    align-items: center;
+    padding-top: 15px;
+}
+
+#menu {
+    display: flex;
+    list-style-type: none;
+    gap: 30px;
+    align-items: center;
+    font-size: 22px;
+    padding-left: 200px;
+    padding-top: 12px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    padding: 10px;
+}
+
+#menulist:hover {
+    background-color: #2f9e41;
+    border-radius: 5px;
+}
+
+/* menu sanduiche abaixo  */
+.menu-icon {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    padding-left: 50px;
+}
+
+/* menu sanduiche acima */
+
+/* Oculta o checkbox */
+#menu-toggle {
+    display: none;
+}
+
+#disciplinas {
+    color: #00420C;
+    font-weight: 800;
+}
+
+.main1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    padding-top: 5px;
+}
+
+.main1 p {
+    font-size: 22.5px;
+}
+
+button {
+    width: 170px;
+    height: 49px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    justify-content: center;
+}
+
+#button {
+    background-color: #212529;
+    color: white;
+}
+
+#botao {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #00420C;
+    color: white;
+    padding: 0 20px;
+    height: 123px;
+}
+
+#foot {
+    font-size: 20px;
+    text-align: right;
+    margin-right: 100px;
+}
+
+#social1 {
+    display: flex;
+    gap: 15px;
+    margin-left: 100px;
+}
+
+#social1 img {
+    width: 22x;
+    height: 22px;
+    object-fit: contain;
+}
+
+#imagens {
+    display: grid;
+    grid-template-areas:
+        'img img'
+        'img img'
+        'img img'
+        'img img'
+        'button button';
+    justify-content: center;
+    gap: 50px;
+}
+
+/* inicio do mobile */
+
+@media (max-width: 375px) {
+    header {
+        max-width: 375px;
+    }
+    /* Muda o título */
+    #titulo2 {
+        display: block;
+        font-size: 37px;
+    }
+
+    #titulo1 {
+        display: none;
+    }
+
+    header {
+        flex-direction: row;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .menuimg {
+        display: none;
+    }
+
+    .menu-icon {
+        display: block;
+        color: white;
+    }
+
+    /* Exibir o sanduíche */
+    #menu-toggle:checked+.menu-icon+.menuimg {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background-color: #333;
+        width: 100%;
+        height: 50%;
+        padding-left: 80px;
+    }
+
+    #menu {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #menu li a {
+        padding: 10px;
+        text-align: center;
+        display: block;
+        background-color: #2f9e41;
+        color: white;
+    }
+    #imagens {
+        display: flex;
+        flex-direction: column;
+        margin: 10px;
+        padding-bottom: 30px;
+        justify-content: space-between;
+    }
+
+    #botao {
+        display: flex;
+        justify-content: center;
+        padding-bottom: 30px;
+    }
+
+    .main1 {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        font-size: 10px;
+    }
+
+    footer {
+        display: grid;
+        grid-template-rows: 1fr 1fr;
+    }
+    #social1 {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+    #foot {
+        display: flex;
+        padding-left: 30px;
+        align-items: center;
+    }
+
+}
