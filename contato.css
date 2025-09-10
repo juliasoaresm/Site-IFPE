@@ -33,6 +33,15 @@ header {
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
+.redes {
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.redes:hover {
+     transform: scale(1.3);
+}
+
 #logo {
     width: 40px;
     height: auto;
